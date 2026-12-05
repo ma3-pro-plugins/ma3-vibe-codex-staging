@@ -4,7 +4,7 @@
   "plugins": [
     {
       "name": "ma3-vibe",
-      "source": { "source": "url", "url": "https://claude-buyer-country-ma3-pro-plugins-website.ma3-pro-plugins-website.workers.dev/agent-plugins/staging-test/codex/0.2.2/mac-apple-silicon.git" },
+      "source": { "source": "url", "url": "https://claude-buyer-country-ma3-pro-plugins-website.ma3-pro-plugins-website.workers.dev/agent-plugins/staging-test/codex/0.2.3/mac-apple-silicon.git" },
       "policy": { "installation": "AVAILABLE", "authentication": "ON_INSTALL" },
       "category": "Productivity"
     }
